@@ -1,0 +1,26 @@
+RUTA/AL/ARCHIVO_GIGANTE
+Modello/UNIDATASET/
+
+c
+[B[B
+[A
+
+
+
+
+c
+# macOS basura
+.DS_Store
+
+# dataset (ruta real)
+Modello/UNITIDATASET/
+
+# macOS basura
+.DS_Store
+
+# dataset (ruta real)
+Modello/UNITIDATASET/
+
+# archivos pesados típicos
+*.bag
+*.mat
